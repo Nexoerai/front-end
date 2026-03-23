@@ -38,7 +38,7 @@ const EnhancedFooter = () => {
                                 <div className="inline-flex flex-col gap-4 text-left w-fit mx-auto lg:mx-0">
                                     
                                     <Link 
-                                        to="/" 
+                                        to="/nexorai" 
                                         className="mt-8 flex items-center justify-between w-full lg:w-auto px-8 py-4 bg-white text-[#050505] font-black uppercase tracking-[0.3em] text-[11px] rounded-sm hover:bg-orange-600 hover:text-white transition-all group relative overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.05)] hover:shadow-[0_0_40px_rgba(234,88,12,0.4)]"
                                     >
                                         <div className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 -translate-x-[150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-in-out" />

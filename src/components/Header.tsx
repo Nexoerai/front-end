@@ -80,7 +80,7 @@ const Header = () => {
             {/* Right: Primary Action */}
             <div className="flex items-center z-20">
               <motion.a
-                href="/#contact"
+                href="/nexorai"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="bg-orange-600 text-white px-4 md:px-6 py-2 md:py-2.5 rounded-full font-black text-[9px] md:text-[10px] uppercase tracking-[0.2em] shadow-lg shadow-orange-600/20 hover:shadow-orange-600/40 transition-all border border-orange-500/20 block"
