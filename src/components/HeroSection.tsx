@@ -79,7 +79,7 @@ const HeroSection = () => {
                 Explore Features
               </motion.a>
               <motion.a
-                href="#intelligence"
+                href="/nexorai"
                 whileHover={{ scale: 1.05 }}
                 className="w-full sm:w-auto border border-white/10 text-white px-10 py-4 rounded-full font-bold text-xs hover:bg-white/5 transition-all flex items-center justify-center gap-2 uppercase tracking-widest"
               >

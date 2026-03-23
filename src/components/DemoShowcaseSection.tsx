@@ -85,7 +85,7 @@ const DemoShowcaseSection = () => {
                         </div>
 
                         <div className="pt-6">
-                            <a href="#services" className="flex items-center gap-4 bg-white hover:bg-orange-600 text-black hover:text-white px-8 py-4 rounded-xl font-black uppercase text-xs tracking-widest transition-all group w-fit">
+                            <a href="/nexorai" className="flex items-center gap-4 bg-white hover:bg-orange-600 text-black hover:text-white px-8 py-4 rounded-xl font-black uppercase text-xs tracking-widest transition-all group w-fit">
                                 EXPLORE_FULL_ARCHITECTURE
                                 <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                             </a>
